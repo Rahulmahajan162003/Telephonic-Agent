@@ -1,25 +1,24 @@
-# Real-Time AI Voice Calling Agent
+# Real-Time AI Voice Calling Agent (Free Stack)
 
-A production-ready Voice AI Calling Agent built with Twilio, OpenAI, Deepgram, and ElevenLabs.
+A production-ready Voice AI Calling Agent built with **Twilio**, **Google Gemini**, and **Deepgram**. Optimized for zero-cost testing using free tiers and trial credits.
 
 ## 🚀 Features
 - **Real-Time Bidirectional Voice**: Low-latency audio streaming between Twilio and AI.
-- **Intelligent Conversations**: Powered by OpenAI GPT-4o-mini.
-- **High-Quality TTS**: ElevenLabs for natural, human-like voice synthesis.
-- **Fast STT**: Deepgram Nova-2 for near-instant transcription.
-- **Premium UI**: Glassmorphic React dashboard.
+- **Intelligent Conversations**: Powered by **Google Gemini 1.5 Flash (Free Tier)**.
+- **High-Quality TTS**: **Deepgram Aura** for natural, human-like voice synthesis (using $200 free credit).
+- **Fast STT**: **Deepgram Nova-2** for near-instant transcription.
+- **Premium UI**: Glassmorphic React dashboard with Tailwind CSS.
 
 ## 🛠️ Tech Stack
 - **Frontend**: React + Tailwind CSS (Vite)
 - **Backend**: Node.js + Express
 - **Telephony**: Twilio Programmable Voice
-- **AI**: OpenAI (LLM), Deepgram (STT), ElevenLabs (TTS)
+- **AI**: Google Gemini (LLM), Deepgram (STT & TTS)
 
 ## 📋 Prerequisites
-- [Twilio Account](https://www.twilio.com/) (Account SID, Auth Token, Twilio Number)
-- [OpenAI API Key](https://platform.openai.com/)
-- [Deepgram API Key](https://console.deepgram.com/)
-- [ElevenLabs API Key](https://elevenlabs.io/)
+- [Twilio Account](https://www.twilio.com/) (Free Trial Credit)
+- [Google AI Studio Key](https://aistudio.google.com/) (Gemini API - Free)
+- [Deepgram API Key](https://console.deepgram.com/) ($200 Free Credit)
 - [ngrok](https://ngrok.com/) (for local testing)
 
 ## ⚙️ Setup Instructions
@@ -32,9 +31,8 @@ TWILIO_ACCOUNT_SID=your_sid
 TWILIO_AUTH_TOKEN=your_token
 TWILIO_PHONE_NUMBER=your_number
 
-OPENAI_API_KEY=your_openai_key
+GEMINI_API_KEY=your_gemini_key
 DEEPGRAM_API_KEY=your_deepgram_key
-ELEVENLABS_API_KEY=your_eleven_key
 
 PORT=5000
 NGROK_URL=your_ngrok_https_url
@@ -74,7 +72,7 @@ npm run dev
 ```
 
 ## ☎️ Usage
-1. Open the frontend URL (usually `http://localhost:5173`).
+1. Open the frontend URL (`http://localhost:5173`).
 2. Enter your phone number in E.164 format (e.g., `+1234567890`).
 3. Click "Call Now".
 4. Answer your phone and start talking to the AI!
